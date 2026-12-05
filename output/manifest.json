@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-05",
+  "cards": [
+    {
+      "word": "rectitude",
+      "file": "vbm_3dca06b7_2026-12-05_01_rectitude.png",
+      "ipa": "/ˈrɛk.tɪ.tjuːd/",
+      "pos": "noun",
+      "definition": "Morally correct behavior or thinking; righteousness."
+    },
+    {
+      "word": "sanguine",
+      "file": "vbm_3dca06b7_2026-12-05_02_sanguine.png",
+      "ipa": "/ˈsæŋ.ɡwɪn/",
+      "pos": "adjective",
+      "definition": "Optimistic or positive, especially in a difficult situation."
+    },
+    {
+      "word": "candor",
+      "file": "vbm_3dca06b7_2026-12-05_03_candor.png",
+      "ipa": "/ˈkæn.dər/",
+      "pos": "noun",
+      "definition": "The quality of being open and honest in expression; frankness."
+    },
+    {
+      "word": "mellifluous",
+      "file": "vbm_3dca06b7_2026-12-05_04_mellifluous.png",
+      "ipa": "/mɪˈlɪf.lu.əs/",
+      "pos": "adjective",
+      "definition": "Sweet or musical; pleasant to hear."
+    },
+    {
+      "word": "alacrity",
+      "file": "vbm_3dca06b7_2026-12-05_05_alacrity.png",
+      "ipa": "/əˈlæk.rɪ.ti/",
+      "pos": "noun",
+      "definition": "Brisk and cheerful readiness."
+    }
+  ]
+}

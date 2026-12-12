@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-12",
+  "cards": [
+    {
+      "word": "tacit",
+      "file": "vbm_3dca06b7_2026-12-12_01_tacit.png",
+      "ipa": "/ˈtæs.ɪt/",
+      "pos": "adjective",
+      "definition": "Understood or implied without being stated explicitly."
+    },
+    {
+      "word": "rectitude",
+      "file": "vbm_3dca06b7_2026-12-12_02_rectitude.png",
+      "ipa": "/ˈrɛk.tɪ.tjuːd/",
+      "pos": "noun",
+      "definition": "Morally correct behavior or thinking; righteousness."
+    },
+    {
+      "word": "pellucid",
+      "file": "vbm_3dca06b7_2026-12-12_03_pellucid.png",
+      "ipa": "/pɪˈluː.sɪd/",
+      "pos": "adjective",
+      "definition": "Translucently clear; easily understood."
+    },
+    {
+      "word": "perspicuous",
+      "file": "vbm_3dca06b7_2026-12-12_04_perspicuous.png",
+      "ipa": "/pərˈspɪk.ju.əs/",
+      "pos": "adjective",
+      "definition": "Clearly expressed and easily understood; lucid."
+    },
+    {
+      "word": "veracity",
+      "file": "vbm_3dca06b7_2026-12-12_05_veracity.png",
+      "ipa": "/vəˈræs.ɪ.ti/",
+      "pos": "noun",
+      "definition": "Conformity to facts; accuracy; habitual observance of truth."
+    }
+  ]
+}

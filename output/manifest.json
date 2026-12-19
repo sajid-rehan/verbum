@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-19",
+  "cards": [
+    {
+      "word": "equanimity",
+      "file": "vbm_3dca06b7_2026-12-19_01_equanimity.png",
+      "ipa": "/ˌiː.kwəˈnɪm.ɪ.ti/",
+      "pos": "noun",
+      "definition": "Mental calmness and composure, especially in difficult situations."
+    },
+    {
+      "word": "perspicuous",
+      "file": "vbm_3dca06b7_2026-12-19_02_perspicuous.png",
+      "ipa": "/pərˈspɪk.ju.əs/",
+      "pos": "adjective",
+      "definition": "Clearly expressed and easily understood; lucid."
+    },
+    {
+      "word": "mellifluous",
+      "file": "vbm_3dca06b7_2026-12-19_03_mellifluous.png",
+      "ipa": "/mɪˈlɪf.lu.əs/",
+      "pos": "adjective",
+      "definition": "Sweet or musical; pleasant to hear."
+    },
+    {
+      "word": "austere",
+      "file": "vbm_3dca06b7_2026-12-19_04_austere.png",
+      "ipa": "/ɒˈstɪər/",
+      "pos": "adjective",
+      "definition": "Severe or strict in manner; without luxury or comfort."
+    },
+    {
+      "word": "rectitude",
+      "file": "vbm_3dca06b7_2026-12-19_05_rectitude.png",
+      "ipa": "/ˈrɛk.tɪ.tjuːd/",
+      "pos": "noun",
+      "definition": "Morally correct behavior or thinking; righteousness."
+    }
+  ]
+}

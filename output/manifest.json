@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-26",
+  "cards": [
+    {
+      "word": "alacrity",
+      "file": "vbm_3dca06b7_2026-12-26_01_alacrity.png",
+      "ipa": "/əˈlæk.rɪ.ti/",
+      "pos": "noun",
+      "definition": "Brisk and cheerful readiness."
+    },
+    {
+      "word": "stoic",
+      "file": "vbm_3dca06b7_2026-12-26_02_stoic.png",
+      "ipa": "/ˈstəʊ.ɪk/",
+      "pos": "adjective",
+      "definition": "Enduring pain or hardship without showing feelings or complaining."
+    },
+    {
+      "word": "tacit",
+      "file": "vbm_3dca06b7_2026-12-26_03_tacit.png",
+      "ipa": "/ˈtæs.ɪt/",
+      "pos": "adjective",
+      "definition": "Understood or implied without being stated explicitly."
+    },
+    {
+      "word": "veracity",
+      "file": "vbm_3dca06b7_2026-12-26_04_veracity.png",
+      "ipa": "/vəˈræs.ɪ.ti/",
+      "pos": "noun",
+      "definition": "Conformity to facts; accuracy; habitual observance of truth."
+    },
+    {
+      "word": "lucid",
+      "file": "vbm_3dca06b7_2026-12-26_05_lucid.png",
+      "ipa": "/ˈluː.sɪd/",
+      "pos": "adjective",
+      "definition": "Expressed clearly; easy to understand."
+    }
+  ]
+}

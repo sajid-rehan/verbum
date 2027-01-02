@@ -1,0 +1,40 @@
+{
+  "date": "2027-01-02",
+  "cards": [
+    {
+      "word": "rectitude",
+      "file": "vbm_3dca06b7_2027-01-02_01_rectitude.png",
+      "ipa": "/ˈrɛk.tɪ.tjuːd/",
+      "pos": "noun",
+      "definition": "Morally correct behavior or thinking; righteousness."
+    },
+    {
+      "word": "tacit",
+      "file": "vbm_3dca06b7_2027-01-02_02_tacit.png",
+      "ipa": "/ˈtæs.ɪt/",
+      "pos": "adjective",
+      "definition": "Understood or implied without being stated explicitly."
+    },
+    {
+      "word": "forbear",
+      "file": "vbm_3dca06b7_2027-01-02_03_forbear.png",
+      "ipa": "/fɔːˈbeər/",
+      "pos": "verb",
+      "definition": "To restrain oneself from doing something; to refrain."
+    },
+    {
+      "word": "alacrity",
+      "file": "vbm_3dca06b7_2027-01-02_04_alacrity.png",
+      "ipa": "/əˈlæk.rɪ.ti/",
+      "pos": "noun",
+      "definition": "Brisk and cheerful readiness."
+    },
+    {
+      "word": "austere",
+      "file": "vbm_3dca06b7_2027-01-02_05_austere.png",
+      "ipa": "/ɒˈstɪər/",
+      "pos": "adjective",
+      "definition": "Severe or strict in manner; without luxury or comfort."
+    }
+  ]
+}
